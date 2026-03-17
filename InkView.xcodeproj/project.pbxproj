@@ -1,0 +1,385 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		173321982CC87B7BDD99B93B /* CameraContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5725D5CD9A3E65F6D9B6D6C5 /* CameraContainerView.swift */; };
+		2C6B199B4F49ED6C089F742F /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B2DBB047FC6750EF7566EB9 /* Extensions.swift */; };
+		35493C25C675F9E6E4D1F464 /* BodyPart.swift in Sources */ = {isa = PBXBuildFile; fileRef = D253533B4311332ADAAA8C39 /* BodyPart.swift */; };
+		5C17B2692525B69C302917D8 /* DALLEService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69F0BA2AFA4F090C852C2488 /* DALLEService.swift */; };
+		605081EC9B082F4EE95CD1C1 /* TattooCreatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 668B76F4960D911659073C55 /* TattooCreatorView.swift */; };
+		69B4A3F4A62A7F2327571CFB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59B71EBA05EB1EEC5C26331F /* ContentView.swift */; };
+		7A7B5BDE55B9F189DB4424F3 /* InkViewApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4ABAE8E967CF947FFBFF863 /* InkViewApp.swift */; };
+		83EE81A37CB21329AEBF34B8 /* APIKeySetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B54D8C9016D1A5D8A42CF74 /* APIKeySetupView.swift */; };
+		8FA2A389D5FBDE640934DF81 /* TattooDesign.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7198A1348333A27FA650A34A /* TattooDesign.swift */; };
+		95C31870C47674B52AE72BC7 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D77C166557C90C2D3699F5E /* HomeView.swift */; };
+		9FB3E57BAE4AC9BC84E18C0C /* DesignPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63F8646D8CE2AEB65DE856ED /* DesignPickerView.swift */; };
+		B1A4166E9CBB056463822F05 /* CameraService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B658C8B24353C12DDF22952D /* CameraService.swift */; };
+		B69CA30810E650FDE0099AEC /* SampleTattooLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915546A2011014230DA5D8B6 /* SampleTattooLibrary.swift */; };
+		D041D444AA382A4A4441BCD4 /* TattooGalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3174FFB30F7DAFD3B67BAEEF /* TattooGalleryView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0D77C166557C90C2D3699F5E /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		1B54D8C9016D1A5D8A42CF74 /* APIKeySetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIKeySetupView.swift; sourceTree = "<group>"; };
+		3174FFB30F7DAFD3B67BAEEF /* TattooGalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TattooGalleryView.swift; sourceTree = "<group>"; };
+		3559E4F1F83E32E1A1974110 /* InkView.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = InkView.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5725D5CD9A3E65F6D9B6D6C5 /* CameraContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraContainerView.swift; sourceTree = "<group>"; };
+		59B71EBA05EB1EEC5C26331F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		5B2DBB047FC6750EF7566EB9 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		63F8646D8CE2AEB65DE856ED /* DesignPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignPickerView.swift; sourceTree = "<group>"; };
+		668B76F4960D911659073C55 /* TattooCreatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TattooCreatorView.swift; sourceTree = "<group>"; };
+		69F0BA2AFA4F090C852C2488 /* DALLEService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DALLEService.swift; sourceTree = "<group>"; };
+		7198A1348333A27FA650A34A /* TattooDesign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TattooDesign.swift; sourceTree = "<group>"; };
+		915546A2011014230DA5D8B6 /* SampleTattooLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleTattooLibrary.swift; sourceTree = "<group>"; };
+		A4ABAE8E967CF947FFBFF863 /* InkViewApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InkViewApp.swift; sourceTree = "<group>"; };
+		B658C8B24353C12DDF22952D /* CameraService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraService.swift; sourceTree = "<group>"; };
+		D253533B4311332ADAAA8C39 /* BodyPart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyPart.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1568BE1A5434B46A0F4AAC07 = {
+			isa = PBXGroup;
+			children = (
+				60298C0CA9A5A11BF7565668 /* Sources */,
+				3B11F17422B4787C3E9DDC2B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		224702D1ABDD2A52865561D3 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B658C8B24353C12DDF22952D /* CameraService.swift */,
+				69F0BA2AFA4F090C852C2488 /* DALLEService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		3B11F17422B4787C3E9DDC2B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3559E4F1F83E32E1A1974110 /* InkView.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4D56B18C16274E43548F34B4 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				5B2DBB047FC6750EF7566EB9 /* Extensions.swift */,
+				915546A2011014230DA5D8B6 /* SampleTattooLibrary.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		60298C0CA9A5A11BF7565668 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				D1B20336F43A40F457290C59 /* App */,
+				8B7306292C3C16C3A51D8A98 /* Models */,
+				224702D1ABDD2A52865561D3 /* Services */,
+				4D56B18C16274E43548F34B4 /* Utilities */,
+				C2EDA5FDAEFF82B98B0946CB /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		8B7306292C3C16C3A51D8A98 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D253533B4311332ADAAA8C39 /* BodyPart.swift */,
+				7198A1348333A27FA650A34A /* TattooDesign.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		C2EDA5FDAEFF82B98B0946CB /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1B54D8C9016D1A5D8A42CF74 /* APIKeySetupView.swift */,
+				5725D5CD9A3E65F6D9B6D6C5 /* CameraContainerView.swift */,
+				59B71EBA05EB1EEC5C26331F /* ContentView.swift */,
+				63F8646D8CE2AEB65DE856ED /* DesignPickerView.swift */,
+				0D77C166557C90C2D3699F5E /* HomeView.swift */,
+				668B76F4960D911659073C55 /* TattooCreatorView.swift */,
+				3174FFB30F7DAFD3B67BAEEF /* TattooGalleryView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D1B20336F43A40F457290C59 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A4ABAE8E967CF947FFBFF863 /* InkViewApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		36FF87D1467B33F792D399A3 /* InkView */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5B0F1A711A3B10ED348FAC60 /* Build configuration list for PBXNativeTarget "InkView" */;
+			buildPhases = (
+				E8DF780789BDFAEAA26D33B8 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = InkView;
+			packageProductDependencies = (
+			);
+			productName = InkView;
+			productReference = 3559E4F1F83E32E1A1974110 /* InkView.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3B83792965420702E5ACA7CD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+			};
+			buildConfigurationList = 89CD59B6209399AC80BFC766 /* Build configuration list for PBXProject "InkView" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 1568BE1A5434B46A0F4AAC07;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				36FF87D1467B33F792D399A3 /* InkView */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E8DF780789BDFAEAA26D33B8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83EE81A37CB21329AEBF34B8 /* APIKeySetupView.swift in Sources */,
+				35493C25C675F9E6E4D1F464 /* BodyPart.swift in Sources */,
+				173321982CC87B7BDD99B93B /* CameraContainerView.swift in Sources */,
+				B1A4166E9CBB056463822F05 /* CameraService.swift in Sources */,
+				69B4A3F4A62A7F2327571CFB /* ContentView.swift in Sources */,
+				5C17B2692525B69C302917D8 /* DALLEService.swift in Sources */,
+				9FB3E57BAE4AC9BC84E18C0C /* DesignPickerView.swift in Sources */,
+				2C6B199B4F49ED6C089F742F /* Extensions.swift in Sources */,
+				95C31870C47674B52AE72BC7 /* HomeView.swift in Sources */,
+				7A7B5BDE55B9F189DB4424F3 /* InkViewApp.swift in Sources */,
+				B69CA30810E650FDE0099AEC /* SampleTattooLibrary.swift in Sources */,
+				605081EC9B082F4EE95CD1C1 /* TattooCreatorView.swift in Sources */,
+				8FA2A389D5FBDE640934DF81 /* TattooDesign.swift in Sources */,
+				D041D444AA382A4A4441BCD4 /* TattooGalleryView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1B37B44D883427C004E66C97 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		2EC5F5FF13B5DB423B1AA67A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		C510647D9EDA43C3698B5FF6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VTW2WZR24L;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.inkview.app;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D946936802C31F81D13282BA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VTW2WZR24L;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.inkview.app;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5B0F1A711A3B10ED348FAC60 /* Build configuration list for PBXNativeTarget "InkView" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D946936802C31F81D13282BA /* Debug */,
+				C510647D9EDA43C3698B5FF6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		89CD59B6209399AC80BFC766 /* Build configuration list for PBXProject "InkView" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2EC5F5FF13B5DB423B1AA67A /* Debug */,
+				1B37B44D883427C004E66C97 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3B83792965420702E5ACA7CD /* Project object */;
+}
